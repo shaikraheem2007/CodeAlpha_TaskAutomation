@@ -1,0 +1,11 @@
+# JPG File Organizer - Requirements
+#
+# This project uses ONLY Python's built-in standard library.
+# No external/third-party packages need to be installed.
+#
+# Standard library modules used:
+#   - os
+#   - shutil
+#   - time
+#
+# Python version required: Python 3.6 or higher
